@@ -1,0 +1,402 @@
+body {
+
+    margin: 0;
+    font-family: Arial;
+
+    background: linear-gradient(120deg, #8b0000, #e30a17);
+
+    color: #222;
+
+    scroll-behavior: smooth;
+
+}
+
+
+
+#progressBar {
+
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 6px;
+    background: white;
+    width: 0%;
+    z-index: 1000;
+
+}
+
+
+
+.hero {
+
+    height: 60vh;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    align-items: center;
+
+    text-align: center;
+
+    color: white;
+
+}
+
+
+
+#scrollBtn {
+
+    margin-top: 20px;
+
+    padding: 12px 25px;
+
+    border: none;
+
+    background: white;
+
+    color: #e30a17;
+
+    border-radius: 30px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+
+}
+
+
+
+#scrollBtn:hover {
+
+    transform: scale(1.1);
+
+}
+
+
+
+nav {
+
+    background: #b80712;
+
+    text-align: center;
+
+    padding: 12px;
+
+}
+
+
+
+nav a {
+
+    color: white;
+
+    margin: 10px;
+
+    text-decoration: none;
+
+    font-weight: bold;
+
+    position: relative;
+
+}
+
+
+
+nav a::after {
+
+    content: "";
+
+    width: 0;
+
+    height: 2px;
+
+    background: white;
+
+    position: absolute;
+
+    left: 0;
+
+    bottom: -5px;
+
+    transition: 0.3s;
+
+}
+
+
+
+nav a:hover::after {
+
+    width: 100%;
+
+}
+
+
+
+main {
+
+    max-width: 900px;
+
+    margin: auto;
+
+    padding: 20px;
+
+}
+
+
+
+.box {
+
+    background: white;
+
+    padding: 25px;
+
+    margin-bottom: 20px;
+
+    border-radius: 10px;
+
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+
+    transition: 0.3s;
+
+}
+
+
+
+.box:hover {
+
+    transform: translateY(-6px);
+
+}
+
+
+
+.cards {
+
+    display: grid;
+
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+
+    gap: 20px;
+
+    margin: 30px 0;
+
+}
+
+
+
+.card {
+
+    background: white;
+
+    padding: 20px;
+
+    border-radius: 10px;
+
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+
+    transition: 0.3s;
+
+}
+
+
+
+.card:hover {
+
+    transform: scale(1.05);
+
+    background: #e30a17;
+
+    color: white;
+
+}
+
+
+
+.symbols {
+
+    display: flex;
+
+    gap: 20px;
+
+    justify-content: center;
+
+}
+
+
+
+.symbol {
+
+    background: white;
+
+    padding: 20px;
+
+    border-radius: 10px;
+
+    text-align: center;
+
+    width: 200px;
+
+    transition: 0.3s;
+
+}
+
+
+
+.symbol span {
+
+    font-size: 40px;
+
+}
+
+
+
+.symbol:hover {
+
+    transform: scale(1.1);
+
+    background: #e30a17;
+
+    color: white;
+
+}
+
+
+
+.list li {
+
+    padding: 6px;
+
+    transition: 0.3s;
+
+}
+
+
+
+.list li:hover {
+
+    color: #e30a17;
+
+    transform: translateX(6px);
+
+}
+
+
+
+.quote {
+
+    text-align: center;
+
+    color: white;
+
+    font-style: italic;
+
+    font-size: 22px;
+
+    margin: 40px 0;
+
+}
+
+
+
+.tools {
+
+    text-align: center;
+
+}
+
+
+
+#searchInput {
+
+    padding: 8px;
+
+    border-radius: 5px;
+
+    border: none;
+
+}
+
+
+
+#themeBtn {
+
+    padding: 8px 12px;
+
+    border: none;
+
+    background: #e30a17;
+
+    color: white;
+
+    border-radius: 5px;
+
+    cursor: pointer;
+
+}
+
+
+
+#topBtn {
+
+    position: fixed;
+
+    bottom: 30px;
+
+    right: 30px;
+
+    background: #e30a17;
+
+    color: white;
+
+    border: none;
+
+    padding: 12px;
+
+    border-radius: 50%;
+
+    display: none;
+
+    cursor: pointer;
+
+}
+
+
+
+footer {
+
+    background: #e30a17;
+
+    color: white;
+
+    text-align: center;
+
+    padding: 15px;
+
+    margin-top: 40px;
+
+}
+
+
+
+.dark {
+
+    background: #111;
+
+    color: white;
+
+}
+
+
+
+.dark .box {
+
+    background: #222;
+
+    color: white;
+
+}
